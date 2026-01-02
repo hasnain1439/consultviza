@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConsultViza</title>
+  <!-- favicon  -->
+  <link rel="shortcut icon" href="assets/images/logo/Favicon.svg" type="image/x-icon">
+  <!-- faremwork of css -->
+  <link rel="stylesheet" href="assets/css/bootstrap-lib/bootstrap.min.css">
+  <!-- style sheet of css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- arabicStyle sheet of css -->
+  <link rel="stylesheet" href="assets/css/arabicStyle.css">
+  <!-- Responsive sheet of css -->
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <!-- fonts awsome icon link  -->
+  <link rel="stylesheet" href="assets/font-awesome-lib/icon/all.min.css">
+  <!-- slick-slider link css -->
+  <link rel="stylesheet" href="assets/css/slick.min.css">
+  <!-- animation of css -->
+  <link rel="stylesheet" href="assets/css/aos.css">
+</head>
+
+<body>
+  <div class="site-wrapper">
+    <div id="ThreeSections-bg">
+      <!--======== 1.1. header section ========-->
+      <div class="bg">
+        <header>
+          <nav class="container navbar navbar-expand-lg">
+            <div class="container-fluid">
+              <!-- site logo -->
+              <div>
+                <a class="nav-logo p-0" href="index.html">
+                  <figure>
+                    <img src="assets/images/logo/logo.svg" alt="logo" class="w-100">
+                  </figure>
+                </a>
+              </div>
+              <div class="d-flex gap-2">
+                <div class="collapse navbar-collapse gap-2" id="navbarSupportedContent">
+                  <ul
+                    class="navbar-nav d-flex justify-content-end align-items-center gap-lg-3 gap-2 mb-2 mb-lg-0 flex-grow-1">
+                    <li class="nav-item">
+                      <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="dropdown-item" href="productdetail.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="shop.html">Contact</a>
+                    </li>
+                    <li class="dropdown">
+                      <a class="nav-link" href="#">Pages <i class="fa-sharp fa-solid fa-sort-down"></i></a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="team.html">Our Team</a></li>
+                        <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                        <li><a class="dropdown-item" href="blogdetail.html">Blog Details</a></li>
+                        <li><a class="dropdown-item" href="testimonial.html">Testimonial</a></li>
+                        <li><a class="dropdown-item" href="faqs.html">FAQS</a></li>
+                        <li><a class="dropdown-item" href="404.html">404</a></li>
+                        <li><a class="dropdown-item" href="coming.html">Coming Soon</a></li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+                <div class="IconModal d-flex flex-row-reverse align-items-center gap-2">
+                  <!-- navigation button  -->
+                  <a href="#" class="icon-link" aria-label="Aside Navigation">
+                    <i class="fa-solid fa-bars open-aside" onclick="open_aside()"></i>
+                  </a>
+                </div>
+                <div>
+                  <button class="hover1 d-sm-block d-none">Get Started</button>
+                </div>
+              </div>
+            </div>
+          </nav>
+          <!--===== aside navigation slidebar =====-->
+          <aside>
+            <div id="mySidenav" class="right-sidbar">
+              <div class="side-nav-logo d-flex justify-content-between align-items-center ps-2 pe-1 nav-logo">
+                <figure class="navbar-brand">
+                  <a href="index.html"><img src="assets/images/logo/logo.svg" alt="logo" class="w-100"></a>
+                </figure>
+                <button class="fa-solid fa-xmark" onclick="close_aside()" aria-label="Toggle Button"> </button>
+              </div>
+              <ul>
+                <li class="nav-item">
+                  <a class="active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a href="productdetail.html">About</a>
+                </li>
+                <li class="nav-item">
+                  <a href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item pt-0">
+                  <div class="d-flex align-items-center justify-content-between " id="slid-btn">
+                    <button class="a-slid page-btn">Pages</button>
+                    <i class="fa-solid fa-caret-down pe-2"></i>
+                  </div>
+                  <ul id="slid-drop">
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="blogdetail.html">Blogs Detail</a></li>
+                    <li><a href="testimonial.html">Testimonial</a></li>
+                    <li><a href="faqs.html">FAQS</a></li>
+                    <li><a href="404.html">404</a></li>
+                    <li><a href="coming.html">Coming Soon</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </header>
+        <!--======== End of 1.1. header section ========-->
+        <!--======== 1.2. Hero section ========-->
+        <div class="Hero position-relative">
+          <div class="container">
+            <div class="row gap-md-0 gap-3">
+              <div class="col-md-7">
+                <div class="d-flex gap-3 flex-column text-center text-md-start">
+                  <div>
+                    <h5 class="d-inline-block">
+                      27 Years of Experience
+                    </h5>
+                  </div>
+                  <h1>Simplifying Your Visa Journey with Expertise and Care</h1>
+                  <p>loem ipsum dolor sit amet consectetur. Et feugiat pretium nisi luctus risus vulputate urna a.
+                    Mattis volutpat id imperdiet con</p>
+                  <div>
+                    <a href="#" class="hover2 d-inline-block">Get Started</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-5 col-sm-8 mx-auto mb-4 mb-md-0">
+                <div class="d-flex justify-content-center align-items-end h-100">
+                  <div class="d-flex w-100">
+                    <div class="px-md-2 px-4 py-4 w-100">
+                      <div class="d-flex justify-content-between align-items-center px-2">
+                        <div class="d-flex position-relative w-100">
+                          <figure><img src="assets/images/index/feedback1.png" class="w-100" alt="viewer1"></figure>
+                          <figure><img src="assets/images/index/feedback2.png" class="w-100" alt="viewer2"></figure>
+                          <figure><img src="assets/images/index/feedback3.png" class="w-100" alt="viewer3"></figure>
+                          <figure><img src="assets/images/index/feedback4.png" class="w-100" alt="viewer4"></figure>
+                        </div>
+                        <div class="d-flex flex-column">
+                          <h5>Clients Feedback</h5>
+                          <div class="d-flex justify-content-between gap-2 align-items-center">
+                            <h2>4.0</h2>
+                            <div class="d-flex flex-column">
+                              <p>Overall Reviews</p>
+                              <div class="d-flex gap-2 pt-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--======== End of 1.2. Hero section ========-->
+      <!--======== 1.3. Card section ========-->
+      <section class="Cards">
+        <div class="container">
+          <div class="position-relative ">
+            <div class="d-flex flex-md-row flex-column gap-3 justify-content-center align-items-center">
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex gap-2 flex-column h-100 text-center align-items-center justify-content-center">
+                  <figure>
+                    <img src="assets/images/icons/card-icon2.svg" alt="global-reach">
+                  </figure>
+                  <h4>Global Reach</h4>
+                  <p>lorm ipsum dolor sit amet consectetur. lorem</p>
+                </div>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex gap-2 flex-column h-100 text-center align-items-center justify-content-center">
+                  <figure>
+                    <img src="assets/images/icons/card-icon4.svg" alt="enhanced-security">
+                  </figure>
+                  <h4>Enhanced Security</h4>
+                  <p>lorm ipsum dolor sit amet consectetur. lorem</p>
+                </div>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex gap-2 flex-column h-100 text-center align-items-center justify-content-center">
+                  <figure>
+                    <img src="assets/images/icons/card-icon.svg" alt="expert-guidance">
+                  </figure>
+                  <h4>Expert Guidance</h4>
+                  <p>lorm ipsum dolor sit amet consectetur. lorem</p>
+                </div>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex gap-2 flex-column h-100 text-center align-items-center justify-content-center">
+                  <figure>
+                    <img src="assets/images/icons/card-icon3.svg" alt="expert-guidance">
+                  </figure>
+                  <h4>24/7 accessibility</h4>
+                  <p>lorm ipsum dolor sit amet consectetur. lorem</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.3. Card section ========-->
+      <!--======== 1.4. About section ========-->
+      <section class="About">
+        <div class="container">
+          <div class="row justify-content-between align-items-center gap-4">
+            <div class="col-md-5 order-2 order-md-1">
+              <div class="position-relative">
+                <figure class="w-100">
+                  <img src="assets/images/index/Mask-group.png" class="w-100" alt="about-img">
+                </figure>
+                <div class="position-absolute">
+                  <figure class="w-100">
+                    <img src="assets/images/index/Frame-32.png" class="w-100" alt="about-brand-tag">
+                  </figure>
+                </div>
+                <div class="position-absolute">
+                  <div class="d-flex align-items-center gap-2 p-2">
+                    <h3>30k+</h3>
+                    <h5>Satisfied <br>Customers</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 order-1 order-md-2">
+              <div class="d-flex flex-column gap-lg-4 gap-3 text-center text-md-start">
+                <div>
+                  <h5 class="d-inline">About</h5>
+                </div>
+                <h2>Your Stress-Free Path to Visa Success</h2>
+                <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus. Commodo
+                  eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna euismod
+                  sem.</p>
+                <div class="row align-items-center">
+                  <div class="col-6">
+                    <div class="d-flex mx-auto flex-md-row flex-column text-center align-items-baseline gap-2">
+                      <div class="mx-auto mx-md-0">
+                        <i class="fa-solid fa-check p-2 rounded-circle"></i>
+                      </div>
+                      <div class="mx-auto mx-md-0">
+                        <p>27 Years of Experience</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="d-flex flex-md-row flex-column text-center align-items-baseline gap-2">
+                      <div class="mx-auto mx-md-0">
+                        <i class="fa-solid fa-check p-2 rounded-circle"></i>
+                      </div>
+                      <div class="mx-auto mx-md-0">
+                        <p>Award Winning Agency</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="d-flex flex-md-row flex-column text-center align-items-baseline gap-2">
+                      <div class="mx-auto mx-md-0">
+                        <i class="fa-solid fa-check p-2 rounded-circle"></i>
+                      </div>
+                      <div class="mx-auto mx-md-0">
+                        <p>Expert Team Members</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="d-flex flex-md-row flex-column text-center align-items-baseline gap-2">
+                      <div class="mx-auto mx-md-0">
+                        <i class="fa-solid fa-check p-2 rounded-circle"></i>
+                      </div>
+                      <div class="mx-auto mx-md-0">
+                        <p>Best Quality Services</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex align-items-center gap-md-3 gap-4 flex-md-row flex-column">
+                  <button class="hover1">Learn More</button>
+                  <div class="d-flex gap-3 align-items-center">
+                    <i class="fa-solid fa-phone fs-4 p-3 rounded-circle"></i>
+                    <div class="d-flex flex-column gap-2 text-start">
+                      <p class="mb-0">Call Now</p>
+                      <a href="#">123-456-7890</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.4.About  section ========-->
+      <!--======== 1.5. Visa section ========-->
+      <section class="Visa overflow-hidden">
+        <div class="container position-relative">
+          <div class="row justify-content-between align-items-center">
+            <div class="col-lg-7 col-sm-8">
+              <div class="d-flex flex-column gap-3 text-center text-sm-start">
+                <div>
+                  <h5 class="d-inline">Vise</h5>
+                </div>
+                <h2>Your One-Stop Solution for All Visa Needs</h2>
+              </div>
+            </div>
+            <div class="visaSlider d-flex my-4 justify-content-between">
+              <div class="px-1">
+                <div class="d-flex flex-column text-center text-sm-start">
+                  <figure class="d-flex justify-content-center align-items-c rounded-circle p-2 mx-auto mx-sm-0"><img
+                      src="assets/images/icons/vise-icon/tourist.svg" alt="VisaCard-logo"></figure>
+                  <div class="d-flex flex-column gap-3 mt-4">
+                    <h4>Tourist Visa</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac. Feugiat
+                      massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut consectetur.</p>
+                    <div class="d-flex justify-content-between">
+                      <a href="#">Learn More</a>
+                      <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="px-1">
+                <div class="d-flex flex-column text-center text-sm-start">
+                  <figure class="d-flex justify-content-center align-items-ce rounded-circle p-3nter mx-auto mx-sm-0">
+                    <img src="assets/images/icons/vise-icon/business.svg" alt="VisaCard-logo"></figure>
+                  <div class="d-flex flex-column gap-3 mt-4">
+                    <h4>Business Visa</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac. Feugiat
+                      massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut consectetur.</p>
+                    <div class="d-flex justify-content-between">
+                      <a href="#">Learn More</a>
+                      <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="px-1">
+                <div class="d-flex flex-column text-center text-sm-start">
+                  <figure class="d-flex justify-content-center align-items-c rounded-circle p-2 mx-auto mx-sm-0"><img
+                      src="assets/images/icons/vise-icon/student.svg" alt="VisaCard-logo"></figure>
+                  <div class="d-flex flex-column gap-3 mt-4">
+                    <h4>Student Visa</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac. Feugiat
+                      massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut consectetur.</p>
+                    <div class="d-flex justify-content-between">
+                      <a href="#">Learn More</a>
+                      <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="px-1">
+                <div class="d-flex flex-column text-center text-sm-start">
+                  <figure class="d-flex justify-content-center align-items rounded-circle p-3-center mx-auto mx-sm-0">
+                    <img src="assets/images/icons/vise-icon/works.svg" alt="VisaCard-logo"></figure>
+                  <div class="d-flex flex-column gap-3 mt-4">
+                    <h4>Work Visa</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac. Feugiat
+                      massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut consectetur.</p>
+                    <div class="d-flex justify-content-between">
+                      <a href="#">Learn More</a>
+                      <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="px-1">
+                <div class="d-flex flex-column text-center text-sm-start">
+                  <figure class="d-flex justify-content-center align-items-center rounded-circle p-3 mx-auto mx-sm-0">
+                    <img src="assets/images/icons/vise-icon/imigaration1.svg" alt="VisaCard-logo"></figure>
+                  <div class="d-flex flex-column gap-3 mt-4">
+                    <h4>Immigration</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac. Feugiat
+                      massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut consectetur.</p>
+                    <div class="d-flex justify-content-between">
+                      <a href="#">Learn More</a>
+                      <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.5. Visa section ========-->
+      <!--======== 1.6. Book section ========-->
+      <section class="Book">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <div class="d-flex flex-column gap-3 text-center text-md-start">
+                <div>
+                  <h5 class="d-inline">Book Now</h5>
+                </div>
+                <h2>Book Your Consultation</h2>
+                <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus. Commodo
+                  eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna euismod
+                  sem.</p>
+                <div class="d-flex gap-4 pt-3 w-100">
+                  <div class="d-flex flex-column gap-3 w-50 text-start">
+                    <h5>From</h5>
+                    <select name="from" id="from">
+                      <option value="Select">Select</option>
+                      <option value="Dubai">Dubai</option>
+                      <option value="UK">UK</option>
+                      <option value="USA">USA</option>
+                      <option value="India">India</option>
+                      <option value="Saudi Arab">Saudi Arab</option>
+                    </select>
+                  </div>
+                  <div class="d-flex flex-column gap-3 w-50 text-start">
+                    <h5>To</h5>
+                    <select name="from" id="from">
+                      <option value="Select">Select</option>
+                      <option value="Dubai">Dubai</option>
+                      <option value="UK">UK</option>
+                      <option value="USA">USA</option>
+                      <option value="India">India</option>
+                      <option value="Saudi Arab">Saudi Arab</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="d-flex gap-4 pt-3 w-100 align-items-baseline">
+                  <div class="d-flex flex-column gap-3 w-50 text-start">
+                    <h5>Date</h5>
+                    <input type="date">
+                  </div>
+                  <div class="d-flex flex-column gap-3 w-50 text-start">
+                    <h5>Passenger</h5>
+                    <div class="d-flex justify-content-between align-items-center Passenge-inp">
+                      <i class="fa-solid my-auto fa-minus"></i>
+                      <input type="number" id="number" placeholder="0">
+                      <i class="fa-solid my-auto fa-plus"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="py-4 w-100">
+                  <button class="hover1">Book Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <figure class="w-100"><img src="assets/images/index/book-section.png" class="w-100"
+                  alt="book-section-img"></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.6. Book section ========-->
+      <!--======== 1.7 Brand section ========-->
+      <section class="Brand">
+        <div class="container">
+          <div>
+            <div class="d-flex flex-column text-center gap-3">
+              <div>
+                <h5 class="d-inline">Brand Partner</h5>
+              </div>
+              <div class="mx-auto">
+                <h2>Trusted by High Growth Startup Investors</h2>
+              </div>
+            </div>
+            <div class="d-flex py-5 brandSlider">
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-1.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-2.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-1.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-2.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-3.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-4.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex reverseBrand" dir="rtl">
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-1.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-2.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-1.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-2.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-3.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+              <div class="px-2">
+                <div class="d-flex justify-content-center align-items-center p-4 text-center">
+                  <figure>
+                    <img src="assets/images/icons/brand-4.svg" class="" alt="">
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.7. Brand section ========-->
+      <!--======== 1.8 Country section ========-->
+      <section class="Country">
+        <div class="container">
+          <div class="d-flex flex-md-row flex-column gap-3 justify-content-between align-items-center">
+            <div class="d-flex flex-column gap-4 text-center text-md-start">
+              <div>
+                <h5 class="d-inline">Our Countries</h5>
+              </div>
+              <h2>Visa Services for These Destinations</h2>
+            </div>
+            <button class="hover1">View All</button>
+          </div>
+          <div class="row py-4">
+            <div class="col-md-3">
+              <div class="position-relative py-4 p-md-0">
+                <figure><img src="assets/images/index/turkey.png" class="w-100" alt="country-img"></figure>
+                <div class="position-absolute">
+                  <figure><img src="assets/images/index/icon-1.png" alt="country-logo"></figure>
+                </div>
+                <div class="position-absolute">
+                  <div class="d-flex h-100 ">
+                    <div class="d-flex mt-auto p-3 flex-column gap-3 p-3">
+                      <h4>Turkey</h4>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="position-relative py-4 p-md-0">
+                <figure><img src="assets/images/index/uae.png" class="w-100" alt="country-img"></figure>
+                <div class="position-absolute">
+                  <figure><img src="assets/images/index/icon-2.png" alt="country-logo"></figure>
+                </div>
+                <div class="position-absolute">
+                  <div class="d-flex h-100 ">
+                    <div class="d-flex mt-auto p-3 flex-column gap-3 p-3">
+                      <h4>UAE - Dubai</h4>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="position-relative py-4 p-md-0">
+                <figure><img src="assets/images/index/srilanka.png" class="w-100" alt="country-img"></figure>
+                <div class="position-absolute">
+                  <figure><img src="assets/images/index/icon-3.png" alt="country-logo"></figure>
+                </div>
+                <div class="position-absolute">
+                  <div class="d-flex h-100 ">
+                    <div class="d-flex mt-auto p-3 flex-column gap-3 p-3">
+                      <h4>Sri - Lanka</h4>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="position-relative py-4 p-md-0">
+                <figure><img src="assets/images/index/uk.png" class="w-100" alt="country-img"></figure>
+                <div class="position-absolute">
+                  <figure><img src="assets/images/index/icon-4.png" alt="country-logo"></figure>
+                </div>
+                <div class="position-absolute">
+                  <div class="d-flex h-100 ">
+                    <div class="d-flex mt-auto p-3 flex-column gap-3 p-3">
+                      <h4>Uk - Landon</h4>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.8 country section ========-->
+      <!--======== 1.9 Process section ========-->
+      <section class="Process">
+        <div class="container">
+          <div class="d-flex flex-column gap-3 text-center py-2">
+            <div>
+              <h5 class="d-inline">
+                Work Process
+              </h5>
+            </div>
+            <h2>Our Streamlined Visa Process</h2>
+            <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus. Commodo eget id
+              ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna euismod sem.</p>
+          </div>
+          <div class="row py-5 gap-4 gap-md-0 ">
+            <div class="col-md-3">
+              <div class="d-flex flex-column text-center gap-4 padding">
+                <div class="rounded-circle mx-auto d-flex justify-content-center align-items-center">
+                  <figure class="py-4"><img src="assets/images/icons/process-icon/Group.svg" alt="Process-card-logo1">
+                  </figure>
+                </div>
+                <div class="d-flex p-md-3 p-4 flex-column gap-3">
+                  <h5>Initial Consultant</h5>
+                  <p>Lorem ipsum dolor sit amet consectetur. Eu urna rhoncus a fringilla.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="d-flex flex-column text-center gap-4">
+                <div class="rounded-circle mx-auto d-flex justify-content-center align-items-center">
+                  <figure class="py-4"><img src="assets/images/icons/process-icon/Group (1).svg"
+                      alt="Process-card-logo2"></figure>
+                </div>
+                <div class="d-flex p-md-3 p-4 flex-column gap-3">
+                  <h5>Documentation & Eligibility Check</h5>
+                  <p>Lorem ipsum dolor sit amet consectetur. Eu urna rhoncus a fringilla.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="d-flex flex-column text-center gap-4 padding">
+                <div class="rounded-circle mx-auto d-flex justify-content-center align-items-center">
+                  <figure class="py-4"><img src="assets/images/icons/process-icon/Group (2).svg"
+                      alt="Process-card-logo3"></figure>
+                </div>
+                <div class="d-flex p-md-3 p-4 flex-column gap-3">
+                  <h5>Application Submission</h5>
+                  <p>Lorem ipsum dolor sit amet consectetur. Eu urna rhoncus a fringilla.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="d-flex flex-column text-center gap-4">
+                <div class="rounded-circle mx-auto d-flex justify-content-center align-items-center">
+                  <figure class="py-4"><img src="assets/images/icons/process-icon/Group (3).svg"
+                      alt="Process-card-logo4"></figure>
+                </div>
+                <div class="d-flex p-md-3 p-4 flex-column gap-3">
+                  <h5>Follow up & Approval</h5>
+                  <p>Lorem ipsum dolor sit amet consectetur. Eu urna rhoncus a fringilla.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== ENd of 1.9 Process section ========-->
+      <!--======== 1.10 Coaching section ========-->
+      <section class="Coaching">
+        <div class="container">
+          <div class="d-flex flex-column gap-3 flex-md-row justify-content-between align-items-center">
+            <div class="d-flex flex-column gap-3 w-50 text-center text-md-start">
+              <div>
+                <h5 class="d-inline">
+                  Coaching And Certification
+                </h5>
+              </div>
+              <h2>Unlock Your Potential with Our Coaching Services</h2>
+            </div>
+            <button class="hover1">View All</button>
+          </div>
+          <div class="row pt-5 gap-3 gap-md-0">
+            <div class="col-md-4">
+              <div class="position-relative">
+                <figure><img src="assets/images/index/img-1.png" class="w-100 rounded" alt="Coaching-img1"></figure>
+                <div class="position-absolute p-3">
+                  <div class="d-flex h-100">
+                    <div class="d-flex flex-column gap-3 mt-auto">
+                      <h5>IELTS Coaching</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="position-relative">
+                <figure><img src="assets/images/index/img-2.png" class="w-100 rounded" alt="Coaching-img2"></figure>
+                <div class="position-absolute p-3">
+                  <div class="d-flex h-100">
+                    <div class="d-flex flex-column gap-3 mt-auto">
+                      <h5>IELTS Coaching</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="position-relative">
+                <figure><img src="assets/images/index/img-3.png" class="w-100 rounded" alt="Coaching-img3"></figure>
+                <div class="position-absolute p-3">
+                  <div class="d-flex h-100">
+                    <div class="d-flex flex-column gap-3 mt-auto">
+                      <h5>IELTS Coaching</h5>
+                      <p>Lorem ipsum dolor sit amet consectetur. Varius nunc elit enim cras gravida amet urna ac.
+                        Feugiat massa orci pulvinar pharetra. Sollicitudin maecenas in massa et fermentum sem ut
+                        consectetur</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.10 Coaching section ========-->
+      <!--======== 1.11 Testimonial section =======-->
+      <section class="Testimonial">
+        <div class="container-fluid">
+          <div class="row align-items-stretch justify-content-between gap-md-0 gap-4">
+            <div class="col-md-6 p-0 order-md-1 order-2">
+              <div class="position-relative">
+                <figure class="w-100"><img src="assets/images/index/testimonial-2.png" class="w-100"
+                    alt="Testimonial-img"></figure>
+                <div class="position-absolute">
+                  <div class="text-center">
+                    <i class="fa-solid fa-play fs-1 p-3"></i>
+                  </div>
+                </div>
+                <div class="position-absolute p-4">
+                  <div class="d-flex flex-column gap-3">
+                    <div>
+                      <h5 class="d-inline-block pb-2">400+ Global Clients</h5>
+                    </div>
+                    <div class="d-flex mt-0">
+                      <figure><img src="assets/images/index/feedback1.png" class="W-100" alt="testimonial-reviwe1">
+                      </figure>
+                      <figure><img src="assets/images/index/feedback2.png" class="W-100" alt="testimonial-reviwe2">
+                      </figure>
+                      <figure><img src="assets/images/index/feedback3.png" class="W-100" alt="testimonial-reviwe3">
+                      </figure>
+                      <figure><img src="assets/images/index/feedback4.png" class="W-100" alt="testimonial-reviwe4">
+                      </figure>
+                      <figure><img src="assets/images/index/feedback1.png" class="W-100" alt="testimonial-reviwe5">
+                      </figure>
+                      <figure><img src="assets/images/index/feedback2.png" class="W-100" alt="testimonial-reviwe6">
+                      </figure>
+                      <span>
+                        <i
+                          class="fa-solid fa-plus fs-5 rounded-circle d-flex justify-content-center align-items-center"></i>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 order-md-2 order-1">
+              <div class="d-flex flex-column px-4 text-center text-md-start">
+                <div>
+                  <h5 class="d-inline">Testimonial</h5>
+                </div>
+                <div class="testimonialSlider py-3">
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex flex-column gap-3">
+                      <h2>What Our Clients Say</h2>
+                      <div class="d-flex mx-auto mx-md-0 gap-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star text-white"></i>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus.
+                        Commodo
+                        eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna
+                        euismod sem.</p>
+                      <div class="position-relative mt-2">
+                        <hr>
+                        <div class="position-absolute">
+                          <i class="fa-solid fa-quote-left fs-2 p-2 rounded-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row gap-3">
+                      <figure class="mx-auto mx-md-0"><img src="assets/images/index/testimonial.png" alt="reviewers1">
+                      </figure>
+                      <div class="d-flex flex-column gap-3">
+                        <h4 class="border-0">Carlos Gislason</h4>
+                        <h5 class="border-0">Forward Division Developer</h5>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex flex-column gap-3">
+                      <h2>What Our Clients Say</h2>
+                      <div class="d-flex mx-auto mx-md-0 gap-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star text-white"></i>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus.
+                        Commodo
+                        eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna
+                        euismod sem.</p>
+                      <div class="position-relative mt-2">
+                        <hr>
+                        <div class="position-absolute">
+                          <i class="fa-solid fa-quote-left fs-2 p-2 rounded-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row gap-3">
+                      <figure class="mx-auto mx-md-0"><img src="assets/images/index/testimonial.png" alt="reviewers2">
+                      </figure>
+                      <div class="d-flex flex-column gap-3">
+                        <h4 class="border-0">Carlos Gislason</h4>
+                        <h5 class="border-0">Forward Division Developer</h5>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex flex-column gap-3">
+                      <h2>What Our Clients Say</h2>
+                      <div class="d-flex mx-auto mx-md-0 gap-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star text-white"></i>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus.
+                        Commodo
+                        eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna
+                        euismod sem.</p>
+                      <div class="position-relative mt-2">
+                        <hr>
+                        <div class="position-absolute">
+                          <i class="fa-solid fa-quote-left fs-2 p-2 rounded-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row gap-3">
+                      <figure class="mx-auto mx-md-0"><img src="assets/images/index/testimonial.png" alt="reviewers3">
+                      </figure>
+                      <div class="d-flex flex-column gap-3">
+                        <h4 class="border-0">Carlos Gislason</h4>
+                        <h5 class="border-0">Forward Division Developer</h5>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex flex-column gap-3">
+                      <h2>What Our Clients Say</h2>
+                      <div class="d-flex mx-auto mx-md-0 gap-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star text-white"></i>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus.
+                        Commodo
+                        eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna
+                        euismod sem.</p>
+                      <div class="position-relative mt-2">
+                        <hr>
+                        <div class="position-absolute">
+                          <i class="fa-solid fa-quote-left fs-2 p-2 rounded-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row gap-3">
+                      <figure class="mx-auto mx-md-0"><img src="assets/images/index/testimonial.png" alt="reviewers4">
+                      </figure>
+                      <div class="d-flex flex-column gap-3">
+                        <h4 class="border-0">Carlos Gislason</h4>
+                        <h5 class="border-0">Forward Division Developer</h5>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex flex-column gap-3">
+                      <h2>What Our Clients Say</h2>
+                      <div class="d-flex mx-auto mx-md-0 gap-2">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star text-white"></i>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Ut quis amet eget at facilisis et lorem faucibus.
+                        Commodo
+                        eget id ut pharetra. Accumsan sagittis urna mi pellentesque placerat egestas. Amet amet magna
+                        euismod sem.</p>
+                      <div class="position-relative mt-2">
+                        <hr>
+                        <div class="position-absolute">
+                          <i class="fa-solid fa-quote-left fs-2 p-2 rounded-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row gap-3">
+                      <figure class="mx-auto mx-md-0"><img src="assets/images/index/testimonial.png" alt="reviewers5">
+                      </figure>
+                      <div class="d-flex flex-column gap-3">
+                        <h4 class="border-0">Carlos Gislason</h4>
+                        <h5 class="border-0">Forward Division Developer</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.11 Testimonial section ========-->
+      <!--======== 1.12 Blog section ========-->
+      <section class="Blog">
+        <div class="container">
+          <div class="d-flex flex-md-row flex-column gap-md-0 gap-3 justify-content-between align-items-center">
+            <div class="d-flex flex-column gap-3 text-center text-md-start">
+              <div>
+                <h5 class="d-inline">Latest News & Blogs</h5>
+              </div>
+              <h2>Discover Our Latest News and Expert Blogs</h2>
+            </div>
+            <button class="hover1">View</button>
+          </div>
+          <div class="row py-5 align-items-stretch gap-4 gap-md-0">
+            <div class="col-md-6">
+              <div class="position-relative h-100">
+                <figure><img src="assets/images/index/blog-1.png" class="w-100" alt="blog-img1"></figure>
+                <div class="d-flex flex-column gap-3 p-4">
+                  <div class="d-flex flex-column gap-3">
+                    <div class="d-flex justify-content-between gap-3">
+                      <h4>Global Perspectives</h4>
+                      <p>12 Dec 2023</p>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur. Sed a vulputate quis proin tristique</p>
+                  </div>
+                  <div class="d-flex flex-sm-row flex-column justify-content-between align-items-center gap-3 gap-sm-0">
+                    <div class="d-flex gap-2 align-self-start">
+                      <a class="px-3 py-1 rounded-pill">Travel</a>
+                      <a class="px-3 py-1 rounded-pill">Immigration</a>
+                      <a class="px-3 py-1 rounded-pill">Work</a>
+                    </div>
+                    <div class="rounded-sm-circle text-center rounded-pill">
+                      <i class="fa-solid fa-arrow-right fs-5 p-2"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex flex-column gap-4 h-100">
+                <div class="position-relative h-50">
+                  <figure><img src="assets/images/index/blog-2.png" class="w-100" alt="blog-img2"></figure>
+                  <div class="d-flex flex-column gap-3 p-4">
+                    <div class="d-flex flex-column gap-3">
+                      <div class="d-flex justify-content-between gap-3">
+                        <h4>Destination Guides</h4>
+                        <p>12 Dec 2023</p>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Sed a vulputate quis</p>
+                    </div>
+                    <div
+                      class="d-flex flex-sm-row flex-column justify-content-between align-items-center gap-3 gap-sm-0">
+                      <div class="d-flex gap-2 align-self-start">
+                        <a class="px-3 py-1 rounded-pill">Travel</a>
+                        <a class="px-3 py-1 rounded-pill">Immigration</a>
+                        <a class="px-3 py-1 rounded-pill">Work</a>
+                      </div>
+                      <div class="rounded-sm-circle text-center rounded-pill">
+                        <i class="fa-solid fa-arrow-right fs-5 p-2"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="position-relative h-50">
+                  <figure><img src="assets/images/index/blog-2.png" class="w-100" alt="blog-img3"></figure>
+                  <div class="d-flex flex-column gap-3 p-4">
+                    <div class="d-flex flex-column gap-3">
+                      <div class="d-flex justify-content-between gap-3">
+                        <h4>Destination Guides</h4>
+                        <p>12 Dec 2023</p>
+                      </div>
+                      <p>Lorem ipsum dolor sit amet consectetur. Sed a vulputate quis</p>
+                    </div>
+                    <div
+                      class="d-flex flex-sm-row flex-column justify-content-between align-items-center gap-3 gap-sm-0">
+                      <div class="d-flex gap-2 align-self-start">
+                        <a class="px-3 py-1 rounded-pill">Travel</a>
+                        <a class="px-3 py-1 rounded-pill">Immigration</a>
+                        <a class="px-3 py-1 rounded-pill">Work</a>
+                      </div>
+                      <div class="rounded-sm-circle text-center rounded-pill">
+                        <i class="fa-solid fa-arrow-right fs-5 p-2"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.12 Blog section ========-->
+      <!--======== 1.13 Experience section ========-->
+      <section class="Experience">
+        <div class="container">
+          <div class="py-5 ps-3 w-50">
+            <div class="d-flex py-md-5 flex-column gap-3 text-center text-md-start">
+              <h2>Experience Hassle-Free Visa Applications</h2>
+              <p>lorem ipsum dolor sit amet consectetur. Vulputate urna id est elit. Tellus urna ullamcorper fusce vel
+                non id quis libero. Ornare vivamus ornare varius ultrices non ligula elit.</p>
+              <div class="text-md-start text-center">
+                <button class="hover1 mx-auto">Get Started</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.13 Experience section ========-->
+      <!--======== 1.14 Frequent section ========-->
+      <section class="Frequent">
+        <div class="container">
+          <div class="row gap-3 gap-md-0">
+            <div class="col-md-5 order-2 order-md-1 h-100">
+              <figure><img src="assets/images/index/frequent.png" class="w-100" alt="Frequent-img"></figure>
+            </div>
+            <div class="col-md-7 order-1 order-md-2 h-100">
+              <div class="d-flex flex-column gap-4 ps-2 text-md-start text-center h-100">
+                <div>
+                  <h5 class="d-inline">Frequent Answer Question</h5>
+                </div>
+                <h2>Quick Answers to Your Visa Queries</h2>
+                <p>Lorem ipsum dolor sit amet consectetur. Vulputate urna id est elit.</p>
+                <div class="accordion" id="accordionExample">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Lorem ipsum dolor sit amet.
+                      </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <strong>This is the first item's accordion body.</strong> It is shown by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Lorem ipsum dolor sit amet.
+                      </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <strong>This is the second item's accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Lorem ipsum dolor sit amet.
+                      </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <strong>This is the third item's accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseThree">
+                        Lorem ipsum dolor sit amet.
+                      </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <strong>This is the third item's accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseThree">
+                        Lorem ipsum dolor sit amet.
+                      </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <strong>This is the third item's accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.14 Frequent section ========-->
+      <!--======== 1.15 Newsletters section ========-->
+      <section class="Newsletter">
+        <div class="container-fluid ">
+          <div class="row justify-content-center align-items-center gap-4 gap-md-0 px-md-5">
+            <div class="col-md-6">
+              <div class="d-flex flex-column gap-3 py-5 text-center text-md-start ps-lg-5">
+                <h2>Stay Informed with Our Newsletter</h2>
+                <p>Get updated information, news, insight or promotions.</p>
+                <span class="d-flex rounded-pill mx-auto mx-md-0 text-center">
+                  <input type="text" class="px-3 " placeholder="Type Your Email">
+                  <button class="btn p-0">Subscribe</button>
+                </span>
+              </div>
+            </div>
+            <div class="col-md-6 set-img">
+              <div class="pe-lg-5">
+                <figure><img src="assets/images/index/newsletter.png" class="w-100" alt="newsletter-img"></figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--======== End of 1.15 Newsletters section ========-->
+      <!--======== 1.16 Footer section ========-->
+      <footer>
+        <div class="container">
+          <div class="row align-items-baseline gy-5">
+            <div class="col-md-4">
+              <div class="d-flex flex-column gap-4">
+                <div class="me-md-auto mx-auto">
+                  <figure><img src="assets/images/logo/logo.svg" class="w-100" alt="footer-logo"></figure>
+                </div>
+                <p>lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt us</p>
+                <div class="d-flex flex-column gap-3 mx-auto mx-md-0 text-center text-md-start">
+                  <h5>Follow Us</h5>
+                  <div class="d-flex gap-3">
+                    <div class="rounded-circle text-center">
+                      <i class="fa-brands fa-x-twitter p-2"></i>
+                    </div>
+                    <div class="rounded-circle text-center">
+                      <i class="fa-brands fa-instagram p-2"></i>
+                    </div>
+                    <div class="rounded-circle text-center">
+                      <i class="fa-brands fa-facebook-f p-2"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-2 col-6">
+              <h5>Quick Links</h5>
+              <ul class="navbar-nav mt-5">
+                <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Testimonial</a></li>
+              </ul>
+            </div>
+            <div class="col-md-2 col-6">
+              <h5>Visa</h5>
+              <ul class="navbar-nav mt-5">
+                <li class="nav-item"><a href="#" class="nav-link">Work Visa</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Student Visa</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Business Visa</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Tour Visa</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h5>Contact Us</h5>
+              <div class="d-flex flex-column gap-3 mt-5">
+                <a class="d-flex align-items-center gap-3">
+                  <div class="rounded-circle text-center">
+                    <i class="fa-solid fa-house p-2"></i>
+                  </div>
+                  <p>Plaza XYZ Street, XYZ City. XYZ </p>
+                </a>
+                <a class="d-flex align-items-center gap-3">
+                  <div class="rounded-circle text-center">
+                    <i class="fa-solid fa-envelope p-2"></i>
+                  </div>
+                  <p>xyz@gmail.com</p>
+                </a>
+                <a class="d-flex align-items-center gap-3">
+                  <div class="rounded-circle text-center">
+                    <i class="fa-solid fa-phone p-2"></i>
+                  </div>
+                  <p>+123-4567-890</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr>
+        <div class="container">
+          <div class="row gap-3 gap-md-0">
+            <div class="col-md-6 text-center text-md-start">
+              <p>Copyright 2024 WasteMnagement, All rights reserved.</p>
+            </div>
+            <div class="col-md-6">
+              <ul class="d-flex gap-md-3 justify-content-md-end justify-content-between">
+                <li class="nav-item"><a href="#" class="nav-link">Terms and Conditions</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Privacy Policy</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Cookies Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!--======== End of 1.16 Footer section ========-->
+    </div>
+  </div>
+
+
+  <!-- bootstrap min javascript  -->
+  <script src="assets/js/javascript-lib/bootstrap.min.js"></script>
+  <!-- j Query -->
+  <script src="assets/js/jquery.js"></script>
+  <!-- slick slider js -->
+  <script src="assets/js/slick.min.js"></script>
+  <!-- main javascript -->
+  <script src="assets/js/custom.js"></script>
+  <!-- animation from javascript -->
+  <script src="assets/js/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 1500,
+    });
+  </script>
+</body>
+
+</html>
